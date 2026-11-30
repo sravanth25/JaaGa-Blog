@@ -11,6 +11,17 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "bhu-bharati-correction-option-unavailable-resurvey-villages": {
+    title: "Bhu Bharati Correction Unavailable? What to Do (2026)",
+    description: "Bhu Bharati corrections now work only in 2,720 resurvey pilot villages. Who is affected, why, and what Telangana landowners can do while the option is closed.",
+    h1: "Bhu Bharati Correction Option Unavailable? Why It Is Limited to Resurvey Villages and What You Can Do",
+    keywords: "bhu bharati correction, bhu bharati correction option not available, bhu bharati pilot villages, land record correction telangana, pahani correction, bhu bharati application rejected, bhu bharati portal problems",
+    schemaType: "BlogPosting",
+    quickAnswer: "Since mid-October 2026, Bhu Bharati's online correction option works only in the roughly 2,720 villages where the land resurvey pilot is under way; the other 8,234 villages will be covered in phases, with no date announced. If your village is not in the pilot, save copies of your Pahani and ROR 1B now, gather proof of the error, and ask your Tahsildar office how urgent cases are being handled.",
+    sources: [
+      { name: "Bhu Bharati (Telangana land records)", url: "https://bhubharati.telangana.gov.in" }
+    ]
+  },
   "hmda-land-auction-checks-before-you-bid": {
     title: "HMDA Land Auction 2026: Checks Before You Bid",
     description: "HMDA is auctioning Hyderabad plots till 27 Nov 2026. EMD, payment deadlines, zoning, FTL, court cases and land records: what to check before you bid.",
