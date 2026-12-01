@@ -11,6 +11,19 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "buying-plot-future-city-rrr-hyderabad-checks": {
+    title: "Plots Near Future City & RRR Hyderabad: 10 Checks",
+    description: "Plots near Hyderabad's Future City and RRR are being sold hard. FCDA and layout approvals, RERA, conversion, 22-A, title, lakes: 10 checks before you pay.",
+    h1: "Buying a Plot Near Future City or the Regional Ring Road? 10 Checks Before You Pay",
+    keywords: "plots near future city hyderabad, future city plots, fcda approved plots, regional ring road plots, rrr plots hyderabad, open plots checklist, hmda approved layout, dtcp layout telangana, lrs telangana",
+    schemaType: "BlogPosting",
+    quickAnswer: "Before buying a plot near Bharat Future City or the Regional Ring Road, verify the layout approval and LP number with HMDA, DTCP or FCDA, the project's TG RERA registration, and that the land is converted from agricultural use. Then check the 22-A status, Pahani, ROR 1B, EC, Tippon map and any lake buffer, ULC or acquisition issues. FCDA has told the NGT it has granted no layout permissions, and the RRR is still awaiting approvals, so treat price-jump promises as sales talk.",
+    sources: [
+      { name: "HMDA (Hyderabad Metropolitan Development Authority)", url: "https://www.hmda.gov.in" },
+      { name: "TG RERA (Telangana Real Estate Regulatory Authority)", url: "https://rera.telangana.gov.in" },
+      { name: "Bhu Bharati (Telangana land records)", url: "https://bhubharati.telangana.gov.in" }
+    ]
+  },
   "bhu-bharati-correction-option-unavailable-resurvey-villages": {
     title: "Bhu Bharati Correction Unavailable? What to Do (2026)",
     description: "Bhu Bharati corrections now work only in 2,720 resurvey pilot villages. Who is affected, why, and what Telangana landowners can do while the option is closed.",
