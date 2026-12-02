@@ -11,6 +11,17 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "tg-rera-penalties-november-2026-lessons-homebuyers": {
+    title: "TG-RERA Fines Builders ₹2.13 Crore: Lessons for Buyers",
+    description: "TG-RERA fined Aliens, Akshita and ELV and ordered refunds on 25 Nov 2026. What each builder did wrong, and 6 checks to make before you book a flat or plot.",
+    h1: "TG-RERA Fines Builders ₹2.13 Crore: What the November 2026 Orders Mean for Homebuyers",
+    keywords: "tg rera penalty, telangana rera orders november 2026, aliens developers rera, rera 10 percent advance, rera registration check telangana, delayed possession interest, rera refund telangana, tg rera complaint",
+    schemaType: "BlogPosting",
+    quickAnswer: "On 25 November 2026, TG-RERA fined Aliens Developers Rs 2 crore, Akshita Infra about Rs 10.07 lakh and ELV Developers about Rs 3.2 lakh, and ordered refunds and delayed-possession interest for buyers in other projects. Two of the fines were for taking more than the 10% advance allowed before a registered agreement. Before you book, check RERA registration, pay no more than 10% before a registered agreement, and verify the title and approved plan.",
+    sources: [
+      { name: "TG RERA (Telangana Real Estate Regulatory Authority)", url: "https://rera.telangana.gov.in" }
+    ]
+  },
   "buying-plot-future-city-rrr-hyderabad-checks": {
     title: "Plots Near Future City & RRR Hyderabad: 10 Checks",
     description: "Plots near Hyderabad's Future City and RRR are being sold hard. FCDA and layout approvals, RERA, conversion, 22-A, title, lakes: 10 checks before you pay.",
