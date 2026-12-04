@@ -11,6 +11,18 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "ghmc-property-tax-search-house-number-owner-name-pay-online": {
+    title: "GHMC Property Tax Search by House No. & Pay Online",
+    description: "Search GHMC property tax by PTIN, house/door number or owner name, find your corporation after the GHMC split, and pay online. Or let JaaGa find it for you.",
+    h1: "GHMC Property Tax Search by House Number, Owner Name or PTIN, and How to Pay Online (2026)",
+    keywords: "ghmc property tax search by house number, property tax search by house number, ghmc property tax search by name, ghmc property tax online payment, pay property tax hyderabad, what is property tax, ptin search, ఆస్తి పన్ను",
+    schemaType: "BlogPosting",
+    quickAnswer: "Search your property tax on your corporation's official website using the PTIN, house (door) number or owner name; for GHMC, use Know Your Property Tax Details at ghmc.gov.in. Since February 2026, Hyderabad's core area is split between GHMC, Cyberabad and Malkajgiri corporations, so check which one your property falls under first. Can't find it? JaaGa can trace your record by house number, door number or owner name and send you the receipt.",
+    sources: [
+      { name: "GHMC (Greater Hyderabad Municipal Corporation)", url: "https://www.ghmc.gov.in" },
+      { name: "e-Municipal Telangana (CDMA)", url: "https://emunicipal.telangana.gov.in" }
+    ]
+  },
   "tg-rera-penalties-november-2026-lessons-homebuyers": {
     title: "TG-RERA Fines Builders ₹2.13 Crore: Lessons for Buyers",
     description: "TG-RERA fined Aliens, Akshita and ELV and ordered refunds on 25 Nov 2026. What each builder did wrong, and 6 checks to make before you book a flat or plot.",
