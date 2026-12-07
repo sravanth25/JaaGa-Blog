@@ -6,6 +6,8 @@ export interface BlogSEO {
   schemaType: string;
   /** Short answer shown in a box at the top of the post. */
   quickAnswer?: string;
+  /** A lead form to show after the article content. */
+  leadForm?: "property-tax";
   /** Official government sources the post relies on. */
   sources?: { name: string; url: string }[];
 }
@@ -17,6 +19,7 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     h1: "GHMC Property Tax Search by House Number, Owner Name or PTIN, and How to Pay Online (2026)",
     keywords: "ghmc property tax search by house number, property tax search by house number, ghmc property tax search by name, ghmc property tax online payment, pay property tax hyderabad, what is property tax, ptin search, ఆస్తి పన్ను",
     schemaType: "BlogPosting",
+    leadForm: "property-tax",
     quickAnswer: "Search your property tax on your corporation's official website using the PTIN, house (door) number or owner name; for GHMC, use Know Your Property Tax Details at ghmc.gov.in. Since February 2026, Hyderabad's core area is split between GHMC, Cyberabad and Malkajgiri corporations, so check which one your property falls under first. Can't find it? JaaGa can trace your record by house number, door number or owner name and send you the receipt.",
     sources: [
       { name: "GHMC (Greater Hyderabad Municipal Corporation)", url: "https://www.ghmc.gov.in" },

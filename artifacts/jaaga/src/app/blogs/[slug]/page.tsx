@@ -12,6 +12,7 @@ import {categories, services} from '@/lib/data';
 import {Badge} from '@/components/ui/badge';
 import Link from 'next/link';
 import {PostSidebar} from '@/components/blog/post-sidebar';
+import { PropertyTaxLeadForm } from '@/components/blog/property-tax-lead-form';
 import {Breadcrumb} from '@/components/common/breadcrumb';
 import {Separator} from '@/components/ui/separator';
 import { Button } from '@/components/ui/button';
@@ -350,6 +351,8 @@ export default async function BlogPostPage({params}: Props) {
               className="prose prose-lg max-w-none text-foreground prose-h2:font-headline prose-h2:font-bold prose-h3:font-headline prose-h3:font-bold prose-a:text-primary hover:prose-a:underline prose-headings:font-headline prose-headings:font-bold prose-p:text-foreground prose-strong:text-foreground"
               dangerouslySetInnerHTML={{ __html: cleanedContent }}
             />
+
+          {seo?.leadForm === 'property-tax' && <PropertyTaxLeadForm />}
 
           {officialSources.length > 0 && (
             <section className="mt-12 rounded-xl border border-border bg-muted/30 p-5">
