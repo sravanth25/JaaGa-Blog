@@ -11,6 +11,17 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "bengaluru-e-khata-whatsapp-download-correct-2026": {
+    title: "Bengaluru e-Khata on WhatsApp: Get, Check & Correct",
+    description: "GBA is sending free e-Khatas to 24 lakh Bengaluru owners on WhatsApp. What to check, how to correct errors with your ePID, and the e-Khata-before-A-Khata rule.",
+    h1: "Bengaluru e-Khata on WhatsApp: How to Get, Check and Correct Your e-Khata (2026)",
+    keywords: "e-khata bengaluru, e-khata whatsapp, gba e-khata, bbmp e-khata download, e-aasthi, epid, e-khata correction, my e-khata my right, b khata to a khata",
+    schemaType: "BlogPosting",
+    quickAnswer: "The Greater Bengaluru Authority is sending free e-Khata certificates to around 24 lakh owners on WhatsApp as a PDF with the property's ePID and a link to the GBA e-Aasthi portal. Check the owner name, address, area and Khata type; use the ePID on the portal to apply for corrections. You now need an e-Khata before applying for an A-Khata. No message? Get help at your ARO office, call 9480683695, or get it online from JaaGa.",
+    sources: [
+      { name: "BBMP / GBA e-Aasthi (e-Khata portal)", url: "https://bbmpeaasthi.karnataka.gov.in" }
+    ]
+  },
   "ghmc-property-tax-search-house-number-owner-name-pay-online": {
     title: "GHMC Property Tax Search by House No. & Pay Online",
     description: "Search GHMC property tax by PTIN, house/door number or owner name, find your corporation after the GHMC split, and pay online. Or let JaaGa find it for you.",
