@@ -11,6 +11,18 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "bank-lost-original-property-documents-rights-compensation": {
+    title: "Bank Lost Your Title Deeds? ₹5,000/Day Rule & What to Do",
+    description: "Bank lost your original property documents after loan repayment? RBI's ₹5,000-a-day rule, the 2026 SBI court orders, and how to claim and rebuild your title.",
+    h1: "Bank Lost Your Original Title Deeds? Your Rights, ₹5,000-a-Day Compensation and What to Do",
+    keywords: "bank lost title deeds, sbi lost title deeds compensation, lost original property documents, rbi 5000 per day, documents after loan closure, lost sale deed, mother deed, certified copy of sale deed, title deed",
+    schemaType: "BlogPosting",
+    quickAnswer: "Under RBI's 2023 circular, as reported, a lender must return your original property documents within 30 days of full repayment or pay Rs 5,000 for each day of delay; if it lost them, it must get you certified copies at its cost within an extra 30 days. In November 2026, the Karnataka High Court ordered SBI to pay over Rs 50 lakh on this basis and held that certified copies alone are not compliance. Get the loss confirmed in writing, claim the compensation, escalate to the RBI Ombudsman, and rebuild your title with certified copies and an EC.",
+    sources: [
+      { name: "Reserve Bank of India (circulars and notifications)", url: "https://www.rbi.org.in" },
+      { name: "RBI Complaint Management System (Ombudsman)", url: "https://cms.rbi.org.in" }
+    ]
+  },
   "bengaluru-e-khata-whatsapp-download-correct-2026": {
     title: "Bengaluru e-Khata on WhatsApp: Get, Check & Correct",
     description: "GBA is sending free e-Khatas to 24 lakh Bengaluru owners on WhatsApp. What to check, how to correct errors with your ePID, and the e-Khata-before-A-Khata rule.",
