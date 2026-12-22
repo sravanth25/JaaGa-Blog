@@ -11,6 +11,17 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "property-registration-hyderabad-process-documents-charges-2026": {
+    title: "Property Registration in Hyderabad 2026: Process & Charges",
+    description: "How to register property in Hyderabad in 2026: step-by-step process on registration.telangana.gov.in, documents required, 7.5% charges, slot booking and PTIN rule.",
+    h1: "Property Registration in Hyderabad (2026): Step-by-Step Process, Documents, Charges and Slot Booking",
+    keywords: "property registration in hyderabad, property registration process in telangana, documents required for property registration in hyderabad, registration charges in hyderabad 2026, slot booking telangana registration, sub registrar office hyderabad, igrs telangana, flat registration hyderabad",
+    schemaType: "HowTo",
+    quickAnswer: "To register property in Hyderabad, enter the deal on registration.telangana.gov.in, pay 7.5% of the market value or sale price (whichever is higher: 5.5% stamp duty, 1.5% transfer duty, 0.5% registration fee), and book a slot at the Sub-Registrar office for the property's area. Seller, buyer and two witnesses attend with original ID; the deed is normally returned the same day. Since November 2026, a PTIN or VLTIN is mandatory in the Core Urban Region.",
+    sources: [
+      { name: "IGRS Telangana, Registration & Stamps Department", url: "https://registration.telangana.gov.in" }
+    ]
+  },
   "bank-lost-original-property-documents-rights-compensation": {
     title: "Bank Lost Your Title Deeds? ₹5,000/Day Rule & What to Do",
     description: "Bank lost your original property documents after loan repayment? RBI's ₹5,000-a-day rule, the 2026 SBI court orders, and how to claim and rebuild your title.",
