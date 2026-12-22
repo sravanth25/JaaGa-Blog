@@ -420,11 +420,17 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     schemaType: "Article"
   },
   "must-known-facts-before-registering-property-in-telangana-a-complete-guide-by-jaaga": {
-    title: "Must-Know Facts Before Registering Property in Telangana | JaaGa",
-    description: "Complete guide by JaaGa on everything you must know before registering property in Telangana — stamp duty, documents, process, and legal checks.",
-    h1: "Must-Know Facts Before Registering Property in Telangana: A Complete Guide",
-    keywords: "property registration Telangana, stamp duty Telangana, Telangana registration guide",
-    schemaType: "Article"
+    title: "Before Registering Property in Telangana: 12 Legal Checks",
+    description: "Registration doesn't prove the seller's title. 12 checks to do before registering property in Telangana: title chain, EC, 22A list, approvals, RERA, PTIN, court cases.",
+    h1: "Before You Register Property in Telangana: 12 Legal Checks to Avoid Fraud (2026)",
+    keywords: "before registering property in telangana, property verification before registration, legal checks before buying property hyderabad, property documents checklist telangana, title verification, encumbrance certificate, 22a prohibited list, property fraud telangana",
+    schemaType: "Article",
+    quickAnswer: "Registration records a transfer but does not prove the seller had a clean title. Before you register, confirm the seller's ownership and co-owners, trace a 30-year title chain, get an EC, check the 22A prohibited list, verify approvals and TG-RERA registration, clear property tax and get the PTIN, close any loan, search for court cases, check the market value and visit the site. Then follow the step-by-step registration process.",
+    sources: [
+      { name: "IGRS Telangana, Registration & Stamps Department", url: "https://registration.telangana.gov.in" },
+      { name: "TG-RERA", url: "https://rerait.telangana.gov.in" },
+      { name: "eCourts Services", url: "https://services.ecourts.gov.in" }
+    ]
   },
   "how-to-download-andhra-pradesh-certified-copy-online-using-jaaga": {
     title: "AP Certified Copy (Nakal) Online: Download with Doc Number",
