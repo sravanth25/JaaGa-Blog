@@ -11,6 +11,18 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "rental-housing-india-rental-agreement-property-verification": {
+    title: "Rental Housing in India: Rent Agreements & Owner Checks",
+    description: "Rental housing is booming in Indian cities. How to verify the owner before renting, what a rental agreement must include, deposit rules, and digital property checks.",
+    h1: "Rental Housing in India: Why Transparent Documentation and Digital Property Verification Are Becoming Essential",
+    keywords: "rental housing in india, rental agreement, rent agreement documents, how to verify property owner before renting, security deposit rules india, model tenancy act, 11 month rent agreement, tenant landlord dispute, property verification",
+    schemaType: "BlogPosting",
+    quickAnswer: "Rental demand is rising in Hyderabad, Bengaluru, Mumbai and Pune, but many deals still run on unverified ownership and incomplete agreements. Before renting, check the landlord's sale deed, ID and property tax receipt, and get a written agreement covering rent, deposit refund, increases, repairs and notice. Leases over one year must be registered; the Model Tenancy Act caps deposits at two months' rent where states have adopted it. Buyers can use JaaGa's digital Property Audit Report to check documents before paying.",
+    sources: [
+      { name: "Model Tenancy Act, 2021 (Ministry of Housing and Urban Affairs)", url: "https://mohua.gov.in" },
+      { name: "IGRS Telangana, Registration & Stamps Department", url: "https://registration.telangana.gov.in" }
+    ]
+  },
   "property-registration-hyderabad-process-documents-charges-2026": {
     title: "Property Registration in Hyderabad 2026: Process & Charges",
     description: "How to register property in Hyderabad in 2026: step-by-step process on registration.telangana.gov.in, documents required, 7.5% charges, slot booking and PTIN rule.",
