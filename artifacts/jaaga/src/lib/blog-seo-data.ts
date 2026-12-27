@@ -11,6 +11,17 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "telangana-land-details-search-by-name-bhu-bharati": {
+    title: "Telangana Land Details Search by Name: Bhu Bharati Guide",
+    description: "Can you search Telangana land details by owner name? What Bhu Bharati allows, how to search by survey number, and 5 ways to find land records from a name.",
+    h1: "Telangana Land Details Search by Name: What Works on Bhu Bharati (2026)",
+    keywords: "telangana land details search by name, land details telangana, bhu bharati land details search, land owner details by survey number telangana, telangana land records, pattadar name search, land details search by name free",
+    schemaType: "HowTo",
+    quickAnswer: "The public Land Details Search on Bhu Bharati does not search the state by owner name. Choose district, mandal and village, then search by survey number and khata, or by pattadar passbook number; the result shows the pattadar's name, extent and land type. Know only a name? Read the survey numbers from the passbook, sale deed or EC, find the number from the land's location, or ask JaaGa to trace it. For Hyderabad houses, GHMC property tax can be searched by owner name.",
+    sources: [
+      { name: "Bhu Bharati, Government of Telangana", url: "https://bhubharati.telangana.gov.in" }
+    ]
+  },
   "rental-housing-india-rental-agreement-property-verification": {
     title: "Rental Housing in India: Rent Agreements & Owner Checks",
     description: "Rental housing is booming in Indian cities. How to verify the owner before renting, what a rental agreement must include, deposit rules, and digital property checks.",
