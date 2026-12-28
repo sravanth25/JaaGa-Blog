@@ -11,6 +11,17 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "ap-prohibited-properties-list-22a-check-online": {
+    title: "AP Prohibited Properties List (22A): Check Online 2026",
+    description: "Check if land is on the AP 22A prohibited properties list for free on IGRS AP, see the categories removed in 2026, and learn how to remove a wrong entry.",
+    h1: "Prohibited Properties List (22A) in Andhra Pradesh: How to Check Online and Remove Land (2026)",
+    keywords: "prohibited properties ap, ap prohibited properties list, 22a prohibited list andhra pradesh, 22a land ap, igrs ap prohibited property check, remove land from 22a list ap, section 22a registration act",
+    schemaType: "HowTo",
+    quickAnswer: "Land on Andhra Pradesh's Section 22A prohibited list cannot be registered. Check it free on registration.ap.gov.in under Prohibited Properties: choose Rural or Urban, then district, mandal, village and survey number, and check every sub-division. In January 2026, five categories including private patta lands were removed from the list. A wrong entry is removed by revenue authorities (an application to the District Collector, commonly via MeeSeva), not by the Sub-Registrar.",
+    sources: [
+      { name: "IGRS Andhra Pradesh, Registration & Stamps Department", url: "https://registration.ap.gov.in" }
+    ]
+  },
   "telangana-land-details-search-by-name-bhu-bharati": {
     title: "Telangana Land Details Search by Name: Bhu Bharati Guide",
     description: "Can you search Telangana land details by owner name? What Bhu Bharati allows, how to search by survey number, and 5 ways to find land records from a name.",
