@@ -311,15 +311,15 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     ]
   },
   "adangal-ror-1b-land-records-guide": {
-    title: "ROR Full Form, Adangal & 1B Meaning (Telangana & AP)",
-    description: "ROR full form is Record of Rights. See how ROR, Adangal, 1B and Pahani differ, what each one shows, and how to check them online before buying land.",
-    h1: "ROR Full Form in Land Records: Adangal, 1B and Pahani Explained",
-    keywords: "ror full form, ror full form in land records, 1b adangal, ror 1b",
+    title: "ROR Full Form & Meaning: Record of Rights in Every State",
+    description: "ROR full form is Record of Rights. What ROR is called in each state (1B, Adangal, 7/12, RTC, Jamabandi, Khatian), what it shows, and how to download it.",
+    h1: "ROR Full Form and Meaning: Record of Rights in Every State (1B, Adangal, 7/12, RTC, Jamabandi)",
+    keywords: "ror full form, ror meaning, ror full form in land records, record of rights, ror 1b, 1b adangal, jamabandi, 7/12 extract, rtc pahani, khatauni, khatian",
     schemaType: "Article",
-    quickAnswer: "ROR stands for Record of Rights, the master register of who owns land and on what terms. Adangal (called Pahani in Telangana) records how agricultural land is used, and the 1B lists each pattadar's name, khata number and extent. Check them online on Bhu Bharati in Telangana or MeeBhoomi in Andhra Pradesh, and make sure the owner name, survey number and extent match across all of them.",
+    quickAnswer: "ROR stands for Record of Rights, the land revenue register of who holds land, how much and on what terms. It goes by different names: ROR-1B and Adangal in Telangana and Andhra Pradesh, 7/12 in Maharashtra and Gujarat, RTC in Karnataka, Patta-Chitta in Tamil Nadu, Khatauni in Uttar Pradesh, Jamabandi in Rajasthan, Haryana and Himachal, and Khatian in Odisha and West Bengal. Before buying, make sure the owner name, survey number and extent match across these records.",
     sources: [
       { name: "Bhu Bharati (Telangana land records)", url: "https://bhubharati.telangana.gov.in" },
-      { name: "MeeBhoomi (Andhra Pradesh land records)", url: "https://meebhoomi.ap.gov.in" }
+      { name: "Meebhoomi (Andhra Pradesh land records)", url: "https://meebhoomi.ap.gov.in" }
     ]
   },
   "bhoomi-rtc-pahani-karnataka-guide": {
