@@ -11,6 +11,19 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "hidden-costs-buying-property-hyderabad": {
+    title: "Hidden Costs of Buying a Flat in Hyderabad (2026 Checklist)",
+    description: "Beyond the price: 7.5% registration charges, GST, parking, corpus fund, maintenance, brokerage and loan fees. See a ₹60 lakh example and plan your budget.",
+    h1: "Hidden Costs of Buying a Property in Hyderabad: Full Checklist Beyond the Price (2026)",
+    keywords: "hidden costs of buying property, extra charges when buying a flat, total cost of buying a flat in hyderabad, gst on under construction flat, corpus fund apartment, registration charges hyderabad",
+    schemaType: "Article",
+    quickAnswer: "On top of the price, plan for 7.5% registration charges (on the market value or price, whichever is higher), 5% GST on under-construction flats (1% for affordable housing, nil on ready flats), parking, clubhouse and location charges, a corpus fund and advance maintenance, brokerage, legal verification and home-loan fees. On a ₹60 lakh under-construction flat, registration and GST alone add about ₹7.5 lakh.",
+    sources: [
+      { name: "IGRS Telangana, Registration & Stamps Department", url: "https://registration.telangana.gov.in" },
+      { name: "GST Council: FAQ on real estate sector", url: "https://www.gstcouncil.gov.in/sites/default/files/2024-02/faq_ii_real-estate-sector.pdf" },
+      { name: "CBIC Circular 109/28/2019-GST (RWA maintenance)", url: "https://cbic-gst.gov.in/pdf/circular-cgst-109n.pdf" }
+    ]
+  },
   "sub-registrar-offices-hyderabad-sro-list": {
     title: "SRO Hyderabad: Sub-Registrar Office List & Areas Covered",
     description: "Find your Sub-Registrar office in Hyderabad. SRO list for Rangareddy, Medchal and Sangareddy with codes and the areas each covers, plus how to check yours.",
