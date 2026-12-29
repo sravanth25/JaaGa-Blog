@@ -11,6 +11,17 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "sub-registrar-offices-hyderabad-sro-list": {
+    title: "SRO Hyderabad: Sub-Registrar Office List & Areas Covered",
+    description: "Find your Sub-Registrar office in Hyderabad. SRO list for Rangareddy, Medchal and Sangareddy with codes and the areas each covers, plus how to check yours.",
+    h1: "Sub-Registrar Offices (SRO) in Hyderabad: Full List and How to Find Yours (2026)",
+    keywords: "sro telangana, sub registrar office hyderabad, know your sro telangana, sro list hyderabad, kukatpally sub registrar office, uppal sro, gandipet sro, ranga reddy sro",
+    schemaType: "Article",
+    quickAnswer: "A property must be registered at the Sub-Registrar office that covers its village or locality. Greater Hyderabad spans offices in Rangareddy, Medchal-Malkajgiri, Sangareddy and Hyderabad districts: for example, Gachibowli and Madhapur fall under Ranga Reddy (R.O.), Kokapet and Narsingi under Gandipet, and Uppal and Nagole under Uppal. Find yours from your last deed or EC, JaaGa's Know Your SRO tool, or the slot booking screen on registration.telangana.gov.in.",
+    sources: [
+      { name: "IGRS Telangana, Registration & Stamps Department", url: "https://registration.telangana.gov.in" }
+    ]
+  },
   "ap-prohibited-properties-list-22a-check-online": {
     title: "AP Prohibited Properties List (22A): Check Online 2026",
     description: "Check if land is on the AP 22A prohibited properties list for free on IGRS AP, see the categories removed in 2026, and learn how to remove a wrong entry.",
