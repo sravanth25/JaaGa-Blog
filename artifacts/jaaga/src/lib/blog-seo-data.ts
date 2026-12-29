@@ -11,6 +11,18 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "fmb-sketch-ap-bhunaksha-download-survey-number": {
+    title: "FMB Sketch AP & Bhunaksha AP: Download by Survey Number",
+    description: "Download the FMB sketch, LP map or village map in Andhra Pradesh by survey or LP number on Meebhoomi and Bhunaksha AP. Steps, resurvey changes and checks.",
+    h1: "FMB Sketch AP and Bhunaksha AP: Download the Land Map by Survey or LP Number (2026)",
+    keywords: "fmb sketch ap, bhunaksha ap, ap fmb map download, fmb map ap with survey number, bhunaksha ap gov in fmb, lp map andhra pradesh, meebhoomi fmb",
+    schemaType: "HowTo",
+    quickAnswer: "The FMB (Field Measurement Book) sketch is the official survey drawing of a survey number in Andhra Pradesh. Get it on meebhoomi.ap.gov.in under LP Map / FMB / Village Map by selecting the district, mandal, village and survey number, or on Bhunaksha AP by clicking the plot and generating a Map Report. In resurveyed villages, search with the new LP (Land Parcel) number from the passbook. JaaGa can also fetch it for any survey number.",
+    sources: [
+      { name: "Meebhoomi, Government of Andhra Pradesh", url: "https://meebhoomi.ap.gov.in" },
+      { name: "Bhunaksha Andhra Pradesh", url: "https://bhunaksha.ap.gov.in" }
+    ]
+  },
   "hidden-costs-buying-property-hyderabad": {
     title: "Hidden Costs of Buying a Flat in Hyderabad (2026 Checklist)",
     description: "Beyond the price: 7.5% registration charges, GST, parking, corpus fund, maintenance, brokerage and loan fees. See a ₹60 lakh example and plan your budget.",
