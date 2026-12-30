@@ -11,6 +11,19 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "ptin-number-search-apply-telangana-andhra-pradesh": {
+    title: "PTIN Number: Search & Apply in Telangana and AP (2026)",
+    description: "Find your PTIN by door number or owner name in GHMC, Telangana towns and AP, apply for a new PTIN or VLTIN, and check it before buying property.",
+    h1: "PTIN Number: How to Search and Apply in Telangana and Andhra Pradesh (2026)",
+    keywords: "ptin number, ptin search, ghmc ptin search, how to get ptin number, new ptin apply online, vltin, assessment number property tax ap",
+    schemaType: "HowTo",
+    quickAnswer: "A PTIN (Property Tax Identification Number) is the property tax ID a municipal body gives a building; open plots get a VLTIN. Find it on an old tax receipt, or search by door number or owner name on the GHMC site, the CDMA Telangana portal or cdma.ap.gov.in. A new property gets a PTIN after self-assessment, inspection and payment of the first demand. In Hyderabad it is now needed to book a registration slot.",
+    sources: [
+      { name: "Greater Hyderabad Municipal Corporation", url: "https://www.ghmc.gov.in" },
+      { name: "CDMA Telangana eMunicipal services", url: "https://emunicipal.telangana.gov.in" },
+      { name: "CDMA Andhra Pradesh", url: "https://cdma.ap.gov.in" }
+    ]
+  },
   "fmb-sketch-ap-bhunaksha-download-survey-number": {
     title: "FMB Sketch AP & Bhunaksha AP: Download by Survey Number",
     description: "Download the FMB sketch, LP map or village map in Andhra Pradesh by survey or LP number on Meebhoomi and Bhunaksha AP. Steps, resurvey changes and checks.",
