@@ -11,6 +11,17 @@ export interface BlogSEO {
 }
 
 export const blogSEOMap: Record<string, BlogSEO> = {
+  "sethwar-khasra-pahani-sesala-pahani-telangana": {
+    title: "Sethwar & Khasra Pahani 1954-55 Telangana: Year & Copy",
+    description: "Sethwar ('A' Register), Khasra Pahani 1954-55 and Se-Sala Pahani explained: which year, what each proves and how to get a certified copy in Telangana.",
+    h1: "Sethwar, Khasra Pahani (1954-55) and Se-Sala Pahani in Telangana: Year, Meaning and How to Get a Copy",
+    keywords: "sethwar, sethwar pahani, sethwar pahani year, khasra pahani, khasra pahani 1954-55, sesala pahani, chesala pahani, old pahani telangana",
+    schemaType: "Article",
+    quickAnswer: "The Sethwar ('A' Register) is the settlement-time register of a Telangana village, listing each survey number's area, holder, land nature, soil and irrigation. The Khasra Pahani is the village pahani for 1954-55, and the Se-Sala (Chesala) Pahani covers 1956-57 to 1958-59. Sethwars come from the district Survey and Land Records office and old pahanis from the Tahsildar office; JaaGa can also get the Sethwar for a survey number.",
+    sources: [
+      { name: "Bhu Bharati, Government of Telangana", url: "https://bhubharati.telangana.gov.in" }
+    ]
+  },
   "ptin-number-search-apply-telangana-andhra-pradesh": {
     title: "PTIN Number: Search & Apply in Telangana and AP (2026)",
     description: "Find your PTIN by door number or owner name in GHMC, Telangana towns and AP, apply for a new PTIN or VLTIN, and check it before buying property.",
