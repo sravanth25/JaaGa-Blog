@@ -257,10 +257,10 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     schemaType: "BlogPosting"
   },
   "tgspdcl-electricity-bill-name-change-hyderabad": {
-    title: "TGSPDCL Name Change Online: Documents, Steps & Timeline",
-    description: "Change the name on your TGSPDCL electricity bill after buying a property in Hyderabad. Documents list, online and office steps, and what delays approval.",
-    h1: "TGSPDCL Electricity Bill Name Change in Hyderabad: Documents, Process & Timeline",
-    keywords: "TGSPDCL name change, electricity bill name change Hyderabad, TGSPDCL process",
+    title: "TGSPDCL Name Change Online: Electricity Bill Name Change",
+    description: "How to change the name on your electricity bill in Telangana (TGSPDCL title transfer) online or at the office: documents, steps and timeline.",
+    h1: "TGSPDCL Name Change: How to Change the Name on Your Electricity Bill in Telangana",
+    keywords: "tgspdcl name change, tgspdcl name change online, tgspdcl title transfer online, name change in electricity bill telangana, how to change name in electricity bill in telangana, electricity bill name change",
     schemaType: "HowTo",
     quickAnswer: "To change the name on a TGSPDCL electricity bill, apply on the TGSPDCL portal under Name Change / Title Transfer using your Unique Service Number (USC), or at your local sub-division office. Keep the registered sale deed, ID proof, latest electricity bill and house tax receipt ready. After approval, the new name usually appears within one or two billing cycles.",
     sources: [
@@ -268,10 +268,10 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     ]
   },
   "how-to-check-22a-prohibited-land-in-telangana": {
-    title: "Bhu Bharathi Prohibited Land List: Check 22A by Survey No",
-    description: "Check if a Telangana survey number is on the 22A prohibited list using Bhu Bharati or IGRS, step by step. Plus: can you buy 22A land, and how to get it removed.",
-    h1: "How to Check 22A Prohibited Land in Telangana Before Buying Property",
-    keywords: "22A prohibited land Telangana, Section 22A check, Telangana land records",
+    title: "Bhu Bharathi Prohibited Land Details: 22A Lands in Telangana",
+    description: "Check Bhu Bharathi prohibited land details and 22A lands in Telangana by survey number. Steps, IGRS prohibited properties search, buying risks and removal.",
+    h1: "Bhu Bharathi Prohibited Land Details: How to Check 22A Lands in Telangana (2027)",
+    keywords: "bhu bharathi prohibited land details, 22a lands in telangana, how to check 22a lands in telangana, bhu bharathi prohibited list, prohibited properties telangana, igrs telangana prohibited properties",
     schemaType: "HowTo",
     quickAnswer: "To check 22A prohibited land in Telangana, open the Bhu Bharati portal (bhubharati.telangana.gov.in) or the IGRS Telangana prohibited property search, select your district, mandal and village, and search by survey number. If the survey number is listed under Section 22A, the Sub-Registrar will refuse to register a sale, and banks will not lend against it, so check before you pay any advance.",
     sources: [
@@ -294,10 +294,10 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     schemaType: "Article"
   },
   "property-card-online-7-12-download-maharashtra": {
-    title: "Property Card vs 7/12 Utara Maharashtra: Download & Read",
-    description: "Property card or 7/12? Learn which Maharashtra record you need, how to download both through Mahabhulekh and Aapli Chawadi, and how to read Ferfar and 8A.",
-    h1: "How to Download Maharashtra Property Card and 7/12 Utara Online",
-    keywords: "Maharashtra property card, 7/12 Utara, Maharashtra land records",
+    title: "Mahabhulekh Property Card & 7/12 Utara Online (Maharashtra)",
+    description: "Get the property card (city survey utara) and 7/12 utara in Maharashtra online. Which one you need, download steps, and how to read Ferfar and 8A.",
+    h1: "Mahabhulekh Property Card and 7/12 Utara Online: Maharashtra Land Records Guide (2027)",
+    keywords: "mahabhulekh property card, mahabhulekh property card online, 7/12 property card online, city survey utara, city survey utara online maharashtra, 7/12 utara download",
     schemaType: "HowTo",
     quickAnswer: "In Maharashtra, the Property Card is the ownership record for urban (CTS) property, while the 7/12 Utara is the record for agricultural land. Both are available online through Mahabhulekh, with related services on Aapli Chawadi. Check the Ferfar (mutation entries) as well to see how ownership changed over time.",
     sources: [
@@ -334,10 +334,10 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     schemaType: "NewsArticle"
   },
   "download-telangana-ec-ror-pahani-jaaga-app": {
-    title: "Telangana Pahani, ROR 1B & EC Download Online (2026)",
-    description: "Download Telangana Pahani (Adangal), ROR 1B and Encumbrance Certificate online. What each record shows, which one you need, and how to get certified copies.",
-    h1: "How to Download Telangana EC, ROR & Pahani Using JaaGa App",
-    keywords: "download Telangana EC, Telangana ROR 1B, Pahani download Telangana",
+    title: "Pahani Telangana: Download Pahani, ROR 1B & EC Online",
+    description: "Download Pahani (Adangal), ROR 1B and EC in Telangana online: which record you need, what each shows, and how to get certified copies.",
+    h1: "Pahani Telangana: How to Download Pahani, ROR 1B and EC Online (2027)",
+    keywords: "pahani telangana, 1b adangal, ror telangana, 1b telangana, pahani download telangana, telangana ec download, ror 1b download",
     schemaType: "HowTo",
     quickAnswer: "Telangana has three key land records: the Pahani (Adangal) shows how agricultural land is used, the ROR 1B shows who owns it, and the Encumbrance Certificate (EC) lists registered transactions such as sales and mortgages. Pahani and ROR 1B come from Bhu Bharati and the EC from IGRS Telangana; JaaGa fetches all three for you online.",
     sources: [
@@ -360,10 +360,10 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     schemaType: "Article"
   },
   "how-to-download-encumbrance-certificate-ec-in-telangana": {
-    title: "Telangana EC Download Online (IGRS): Steps & What to Check",
-    description: "Download an Encumbrance Certificate in Telangana from IGRS by document or survey number. What to check in the EC, what it does not prove, and common mistakes.",
-    h1: "How to Download Encumbrance Certificate (EC) in Telangana Online",
-    keywords: "download EC Telangana, encumbrance certificate Telangana, Dharani EC",
+    title: "EC Telangana: Download by Document Number (TS EC Online)",
+    description: "Download EC in Telangana (TS EC) online from IGRS by document or survey number. Steps, what to check in the encumbrance certificate and common mistakes.",
+    h1: "EC Telangana: How to Download Encumbrance Certificate by Document Number Online (2027)",
+    keywords: "ec telangana, ts ec, ec download telangana by document number, encumbrance certificate telangana, ec download telangana, igrs telangana ec",
     schemaType: "HowTo",
     quickAnswer: "To download an Encumbrance Certificate (EC) in Telangana, go to the IGRS Telangana registration portal, open Encumbrance Certificate services, and search by document number or by property details. A clean EC only shows registered transactions, so always check it together with the sale deed and land records.",
     sources: [
@@ -383,10 +383,10 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     ]
   },
   "bhoomi-rtc-pahani-karnataka-guide": {
-    title: "i-RTC Karnataka: Download Bank-Valid Bhoomi RTC (Pahani)",
-    description: "Free Bhoomi RTC copies are often rejected by banks. Learn what an i-RTC is, how to download the digitally signed Pahani, and how to read every field on it.",
-    h1: "Bhoomi RTC & i-RTC Meaning: Download a Bank-Valid Pahani (Karnataka)",
-    keywords: "i rtc, i-rtc, bhoomi rtc, pahani karnataka",
+    title: "i-RTC Bhoomi Karnataka: Download RTC Pahani Online (2027)",
+    description: "Download i-RTC, the digitally signed Bhoomi RTC Pahani, in Karnataka by survey number. Free RTC vs i-RTC for banks, steps, and how to read each field.",
+    h1: "i-RTC and Bhoomi RTC Pahani Karnataka: How to Download a Bank-Valid RTC (2027)",
+    keywords: "i rtc, i-rtc, rtc bhoomi, bhoomi rtc pahani, i rtc bhoomi, pahani rtc karnataka, bhoomi rtc download, digitally signed rtc karnataka",
     schemaType: "HowTo",
     quickAnswer: "i-RTC is the digitally signed version of the Bhoomi RTC (Pahani), with a government signature and QR code. Banks, courts and registration offices accept it, while the free RTC you can view on landrecords.karnataka.gov.in is unsigned and often rejected. To get one, use the signed-document option on the Bhoomi portal, enter your district, taluk, hobli, village and survey number, and pay the fee.",
     sources: [
@@ -457,10 +457,10 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     schemaType: "HowTo"
   },
   "how-to-download-maharashtra-property-card-using-jaaga-app": {
-    title: "Maharashtra Property Card Download Online (Malmatta Patrak)",
-    description: "Download your Maharashtra Property Card (Malmatta Patrak) online using district, taluka, village and survey or CTS number. Steps plus a fix for 'No Record Found'.",
-    h1: "How to Download Maharashtra Property Card Using the JaaGa App",
-    keywords: "Maharashtra property card download, Malmatta Patrak, JaaGa Maharashtra",
+    title: "Property Card Download Maharashtra: Digital Copy Online",
+    description: "Download a digital property card (Malmatta Patrak) in Maharashtra online by district, taluka, village and CTS number. Steps and fixes for No Record Found.",
+    h1: "Property Card Download Maharashtra: How to Get a Digital Property Card Online (2027)",
+    keywords: "download property card, property card maharashtra, property card download, property card download maharashtra, digital property card download, property card online download, malmatta patrak",
     schemaType: "HowTo",
     quickAnswer: "To download a Maharashtra Property Card (Malmatta Patrak), select Property Card in the JaaGa app or on Mahabhulekh, choose your district, taluka and village or division, and enter the survey or CTS number. If you see \"No Record Found\", re-check the village selection and enter the number exactly as it appears in your documents.",
     sources: [
@@ -482,10 +482,10 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     schemaType: "Article"
   },
   "how-to-download-odisha-plot-map-bhunaksha-simple-and-fast-using-jaaga": {
-    title: "Bhunaksha Odisha Plot Map: Download by Khatiyan & Plot No",
-    description: "Download your Odisha Bhunaksha plot map online in a few minutes. You need the district, village, khatiyan number and plot ID. Step-by-step guide with fixes.",
-    h1: "How to Download Odisha Plot Map (Bhunaksha) Simply and Fast Using JaaGa",
-    keywords: "Odisha Bhunaksha download, Odisha plot map, land map Odisha online",
+    title: "Bhunaksha Odisha Map: Plot Details & Map PDF Download",
+    description: "Download the Bhunaksha Odisha map and plot details as a PDF by district, village and plot number. Step-by-step guide, khatiyan link and common fixes.",
+    h1: "Bhunaksha Odisha Map: How to See Plot Details and Download the Map PDF (2027)",
+    keywords: "bhunaksha odisha map, odisha bhunaksha, bhunaksha odisha plot details, bhu naksha odisha map, bhunaksha odisha map pdf, bhunaksha odisha plot details map village wise",
     schemaType: "HowTo",
     quickAnswer: "Bhunaksha is Odisha's digital plot map, showing a plot's shape, boundaries and location. To download it, choose Plot Map / Bhunaksha, select your district and block or village, then enter the khatiyan number and plot ID. Most errors come from a wrong village selection or plot ID, so copy them exactly from your land record.",
     sources: [
@@ -527,10 +527,10 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     ]
   },
   "how-to-download-andhra-pradesh-certified-copy-online-using-jaaga": {
-    title: "AP Certified Copy (Nakal) Online: Download with Doc Number",
-    description: "Get a certified copy (Nakal) of a registered document in Andhra Pradesh online. You only need the SRO, document number and year. Steps, uses and validity.",
-    h1: "How to Download Andhra Pradesh Certified Copy Online Using JaaGa",
-    keywords: "Andhra Pradesh certified copy, AP property documents download, JaaGa Andhra Pradesh",
+    title: "AP Certified Copy Online: Nakal Document by Doc Number",
+    description: "Get a certified copy (nakal document) of a registered deed in Andhra Pradesh online with the SRO, document number and year. Steps, uses and validity.",
+    h1: "Andhra Pradesh Certified Copy (Nakal Document) Online: Download by Document Number",
+    keywords: "ap certified copy, certified copy andhra pradesh, nakal document, ap nakal online, igrs ap certified copy, certified copy by document number ap",
     schemaType: "HowTo",
     quickAnswer: "A certified copy (Nakal) is an official copy of a document registered at a Sub-Registrar Office in Andhra Pradesh, and it is legally valid. To get one online, you need three details: the Sub-Registrar Office (SRO) where it was registered, the document number, and the registration year.",
     sources: [
@@ -615,10 +615,10 @@ export const blogSEOMap: Record<string, BlogSEO> = {
     schemaType: "BlogPosting"
   },
   "pattadar-passbook-telangana-bhu-bharati-download-correction": {
-    title: "Pattadar Passbook Download on Bhu Bharati (Dharani Replaced)",
-    description: "Dharani was replaced by Bhu Bharati in April 2025. Download your Pattadar Passbook by survey or passbook number, get a duplicate, and fix errors. 2026 steps.",
-    h1: "Pattadar Passbook in Telangana (2026): How to Download, Correct or Replace It on Bhu Bharati",
-    keywords: "pattadar passbook telangana, pattadar passbook download, bhu bharati pattadar passbook, bhu bharati passbook download, duplicate pattadar passbook, pattadar passbook correction, pattadar passbook name correction, eppb download telangana, bhu bharati land details search, dharani passbook",
+    title: "Pattadar Passbook Download Telangana: Bhu Bharati Guide",
+    description: "Download a Pattadar Passbook in Telangana on Bhu Bharati by survey or passbook number, get a duplicate and fix errors. Dharani was replaced in 2025.",
+    h1: "Pattadar Passbook Download in Telangana: Bhu Bharati Steps, Duplicate and Correction (2027)",
+    keywords: "pattadar passbook, pattadar passbook download, patta passbook download telangana, patta passbook download, telangana pattadar passbook, bhu bharati passbook, passbook data correction",
     schemaType: "BlogPosting",
     quickAnswer: "Telangana land records moved from Dharani to Bhu Bharati on 14 April 2025. To download your Pattadar Passbook, go to bhubharati.telangana.gov.in, open Land Details Search, and search by survey number or passbook number. Passbooks issued under Dharani stay valid; new corrections and duplicates are handled on Bhu Bharati.",
     sources: [
